@@ -5,9 +5,9 @@ nev = input("Mi a neved? ")
 print("Szia", nev)
 
 # Az input() MINDIG stringet (szöveget) ad vissza!
-a = input("Első szám: ")   # pl. 5
-b = input("Második szám: ")   # pl. 3
-print(a + b)   # 53 (egymás mellé írja a két szöveget)
+a = input("Első szám: ")
+b = input("Második szám: ")
+print(a + b)
 
 # Átalakítás
 # int()   - Egész számmá
